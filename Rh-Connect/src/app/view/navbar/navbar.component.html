@@ -1,0 +1,17 @@
+<nav class="nav">
+  <!-- Público -->
+  <img src="assets/img/logo-RhConnect/fundo.png" alt="Logo" height="100" width="120">
+  <a routerLink="/vagas">Vagas</a>
+  <a *ngIf="!auth.isLogado()" routerLink="/login">Login</a>
+  <a *ngIf="!auth.isLogado()" routerLink="/cadastro">Cadastro</a>
+
+  <!-- Usuário comum -->
+  <a *ngIf="auth.isLogado() && !auth.isAdmin()" routerLink="/curriculo-form">Cadastrar Currículo</a>
+
+  <!-- Admin -->
+  <a *ngIf="auth.isAdmin()" routerLink="/painel-vagas">Gerenciar Vagas</a>
+  <a *ngIf="auth.isAdmin() " routerLink="/curriculo-list">Painel de Currículos</a>
+
+  <!-- Botão sair -->
+  <button *ngIf="auth.isLogado()" (click)="sair()">Sair</button>
+</nav>

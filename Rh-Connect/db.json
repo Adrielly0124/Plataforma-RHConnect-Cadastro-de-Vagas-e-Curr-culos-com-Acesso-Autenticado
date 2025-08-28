@@ -1,0 +1,157 @@
+{
+  "vagas": [
+    {
+      "id": "f90e",
+      "nome": "Desenvolver BackEnd Pleno\t",
+      "foto": "foto2.avif",
+      "descricao": "Trabalhar com Desenvolvimento Web",
+      "salario": "5000"
+    },
+    {
+      "nome": "Desenvolvedor FullStack",
+      "foto": "foto1.png",
+      "descricao": "Desenvolver sites completos",
+      "salario": "10000",
+      "id": "ad37"
+    },
+    {
+      "id": "7526",
+      "nome": "Desenvolvedor Junior",
+      "foto": "desenvolvedor-de-software.jpg",
+      "descricao": "Auxiliar de desenvolvedor",
+      "salario": "2.000,00"
+    },
+    {
+      "id": "f8e6",
+      "nome": "Desenvolvedor Pleno",
+      "foto": "desenvolvedor-de-software.jpg",
+      "descricao": "Desenvolvedor completo",
+      "salario": "10.000,00"
+    }
+  ],
+  "curriculos": [
+    {
+      "id": "4ceb",
+      "nome": "GILBERTO QUEIROZ DE OLIVEIRA",
+      "email": "drika.dantas24.gmail.com",
+      "telefone": "19988591032",
+      "endereco": "Rua Áureo Aparecido Marrafon, 72 - Jardim Morro Branco",
+      "dataNascimento": "1972-03-16",
+      "dependentes": false,
+      "estadoCivil": "SP",
+      "formacao": "RH",
+      "idiomas": "Inglês",
+      "cursos": "Senai",
+      "areaInteresse": "Gerencia",
+      "objetivo": "Crescimento pessoal",
+      "habilidades": "Liderança",
+      "disponibilidade": false,
+      "experiencia": "Google",
+      "foto": "foto2.webp"
+    },
+    {
+      "id": "c96a",
+      "nome": "Adrielly Dantas De Oliveira",
+      "email": "drika.dantas24.gmail.com",
+      "telefone": "19988591032",
+      "endereco": "Rua Áureo Aparecido Marrafon, 72 - Jardim Morro Branco",
+      "dataNascimento": "2007-08-24",
+      "dependentes": false,
+      "estadoCivil": "SP",
+      "formacao": "Estudante",
+      "idiomas": "Inglês",
+      "cursos": "Senai",
+      "areaInteresse": "Gerencia",
+      "objetivo": "Adquirir experiência",
+      "habilidades": "Liderança",
+      "disponibilidade": true,
+      "experiencia": "",
+      "foto": "foto1.webp"
+    },
+    {
+      "id": "cfe6",
+      "nome": "Endrew",
+      "email": "endrew@gmail.com",
+      "telefone": "19988591032",
+      "endereco": "Rua Áureo Aparecido Marrafon, 72 - Jardim Morro Branco",
+      "dataNascimento": "2002-10-16",
+      "dependentes": false,
+      "estadoCivil": "Solteiro",
+      "formacao": "Analise e Desenvolvimento de sistemas",
+      "idiomas": "Inglês",
+      "cursos": "Senai",
+      "areaInteresse": "Programador Sênior",
+      "objetivo": "Crescer",
+      "habilidades": "liderança",
+      "disponibilidade": false,
+      "experiencia": "Maxion",
+      "foto": ""
+    },
+    {
+      "id": "0a55",
+      "nome": "",
+      "email": "",
+      "telefone": "",
+      "endereco": "",
+      "dataNascimento": "",
+      "dependentes": false,
+      "estadoCivil": "",
+      "formacao": "",
+      "idiomas": "",
+      "cursos": "",
+      "areaInteresse": "",
+      "objetivo": "",
+      "habilidades": "",
+      "disponibilidade": false,
+      "experiencia": "",
+      "foto": ""
+    },
+    {
+      "id": "291f",
+      "nome": "Adrielly Dantas De Oliveira",
+      "email": "drika.dantas24@gmail.com",
+      "telefone": "19988591032",
+      "endereco": "Rua Áureo Aparecido Marrafon, 72 - Jardim Morro Branco",
+      "dataNascimento": "2007-08-24",
+      "dependentes": false,
+      "estadoCivil": "Solteira",
+      "formacao": "",
+      "idiomas": "",
+      "cursos": "",
+      "areaInteresse": "",
+      "objetivo": "",
+      "habilidades": "",
+      "disponibilidade": false,
+      "experiencia": "",
+      "foto": ""
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "email": "admin@rh.com",
+      "senha": "admin123",
+      "tipo": "admin"
+    },
+    {
+      "id": "8880",
+      "email": "teste@gmail.com",
+      "senha": "123456"
+    },
+    {
+      "id": "a568",
+      "email": "teste1@gmail.com",
+      "senha": "12345"
+    },
+    {
+      "id": "7648",
+      "email": "teste2@gmail.com",
+      "senha": "12345"
+    },
+    {
+      "id": "8abc",
+      "email": "teste3@gmail.com",
+      "senha": "123"
+    }
+  ]
+}
